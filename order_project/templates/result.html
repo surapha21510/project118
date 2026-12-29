@@ -4,15 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ผลการซื้อ</title>
+    <link rel="stylesheet" 
+    href="{{ url_for('static', filename='css/order.css') }}">
 </head>
 <body>
-    <h1>ผลการสั่งซื้อสินค้า</h1>
-
-    <p>ชื่อสินค้า : {{product_name}}</p>
-    <p>ราคาต่อหน่วย : {{price}} บาท</p>
-    <p>จำนวน : {{quantity}} ชิ้น</p>
-    <p>ยอดรวม : {{total}} บาท</p>
-
-    <a href="/">กลับหน้าสั่งซื้อสินค้า</a>
+    <table class="order-table">
+    <div class="header"><h1>ผลการสั่งซื้อสินค้า</h1></div>
+    <tr>
+                <th>
+                    <label>ชื่อสินค้า :</label>
+                </th>
+                <td>
+                    {{product_name}}
+                </td>
+    </tr>
+    <tr>
+                <th>
+                    <label>ราคาต่อหน่วย :</label>
+                </th>
+                <td>
+                    {{price}} บาท
+                </td>
+    </tr>
+    <tr>
+                <th>
+                    <label>จำนวน :</label>
+                </th>
+                <td>
+                    {{quantity}} ชิ้น
+                </td>
+    </tr>
+    <tr>
+                <th>
+                    <label>ยอดรวม :</label>
+                </th>
+                <td>
+                    {{total}} บาท
+                </td>
+    <td class="order-actions button,order-actions">
+                    <button type="submit"><a href="/">กลับหน้าสั่งซื้อสินค้า</a></button>
+    </td>
+    </table>
 </body>
 </html>

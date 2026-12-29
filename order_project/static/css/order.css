@@ -1,0 +1,94 @@
+/* <!-- CSS Grid แบ่งพื้นที่ด้านซ้าย 22% และด้านขวา 78% โดยเว้นพื้นที่ด้านบน --> */
+
+.order-layout {
+    display: grid;
+    grid-template-columns: 22% 78%;
+    background: #e6e7e9;
+    padding: 128px 12px 12px 16px;
+    border: 2px solid #dedede;
+    border-radius: 32px 32px 0 0;
+}
+.div.header {
+    grid-area: header;
+    text-align: center;
+}
+/* กำหนดรูปแบบกล่องแบบฟอร์ม */
+.order-layout {
+    background: #ffffff;
+    border: 1px solid #e1e2e5;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px #0002;
+    overflow: hidden;
+}
+
+/* กำหนดรูปแบบตารางสินค้า */
+.order-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #f2f3f5;
+    text-align: left;
+}
+
+.order-table th {
+    padding: 27px 36px;
+    border-bottom: 1px solid #d1d3d7;
+    font-size: 22px;
+    width: 30%;
+}
+.order-table td {
+    padding: 7px 86px;
+    border-bottom: 1px solid #d1d3d7;
+    font-size: 22px;
+    text-align: left;
+    width: 70%;
+}
+
+/* กำหนดปุ่ม Cancel และ Save */
+.order-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding: 18px 36px;
+    background: #f8f9fa;
+}
+
+.order-actions button {
+    background: #5044e5;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 17px 26px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.order-actions button:hover {
+    background: #4034ce;
+}
+
+input[type=text], select, input[type=number] {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 22px;
+}
+
+input[type=submit] {
+    width: 100%;
+    background-color: #4CAF50;
+    color: white;
+    padding: 14px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+input[type=submit]:hover {
+    background-color: #45a049;
+}

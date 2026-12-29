@@ -4,25 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>สั่งซื้อสินค้า</title>
+    <link rel="stylesheet" 
+    href="{{ url_for('static', filename='css/order.css') }}">
 </head>
-<body>
-    <h1>ระบบสั่งซื้อสินค้า</h1>
-    <form action="/submit" method="POST">
+<body class="order-layout">
+    <div class="header"> <h1>ระบบสั่งซื้อสินค้า</h1> </div>
+    <form action="/submit" method="POST" class="order-layout">
 
-        <label>ชื่อสินค้า</label>
-        <input type="text" name="product_name" required>
-        <br><br>
+        <table class="order-table">
+            <tr>
+                <th>
+                    <label>ชื่อสินค้า</label>
+                </th>
+                <td>
+                    <input type="text" name="product_name">
+                </td>
+            </tr>
+            <tr>
+                <th>
+                    <label>ราคาสินค้า</label>
+                </th>
+                <td>
+                    <input type name="price" required>
+                </td>
+            </tr>
 
-        <label>ราคาสินค้า</label>
-        <input type name="price" required>
-        <br><br>
-
-        <label>จำนวนสินค้า</label>
-        <input type="number" name="quantity" required>
-        <br><br>
-        
-        <button type="submit">celculate</button>
-
+            <tr>
+                <th>
+                    <label>จำนวนสินค้า</label>
+                </th>
+                <td>
+                    <input type="number" name="quantity" required>
+                </td>
+            </tr>
+                <td class="order-actions button,order-actions">
+                    <button type="submit">celculate</button>
+                </td>
+            
+        </table>
     </form>
 </body>
 </html>
